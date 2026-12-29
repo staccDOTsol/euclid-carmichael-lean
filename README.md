@@ -1,3 +1,5 @@
+> **Support independent research (one-time or monthly):** [Sponsor on GitHub Sponsors](https://github.com/sponsors/staccDOTsol)
+
 # euclid-carmichael-lean
 
 Standalone, zero-import Lean `4.37.1` certification of all 10 Euclid-Carmichael
