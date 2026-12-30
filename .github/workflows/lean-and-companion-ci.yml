@@ -10,7 +10,7 @@ concurrency:
   cancel-in-progress: true
 jobs:
   verify:
-    runs-on: ubuntu-24.04
+    runs-on: self-hosted
     timeout-minutes: 45
     env:
       CXX: g++-13
@@ -25,9 +25,13 @@ jobs:
         run: |
           set -euo pipefail
           test "$(cat lean-toolchain)" = 'leanprover/lean4:v4.37.1'
-          sudo apt-get update
-          sudo apt-get install -y elan g++-13
-          elan toolchain install leanprover/lean4:v4.37.1
+          if command -v lean >/dev/null 2>&1 && lean --version | grep -q 'version 4.37.1'; then
+            echo "Using Lean 4.37.1 from PATH"
+          else
+            sudo apt-get update
+            sudo apt-get install -y elan g++-13
+            elan toolchain install leanprover/lean4:v4.37.1
+          fi
           lean --version
       - name: Check Lean, replay ten witnesses and sweep n=12 through k=10^14
         run: python3 -I -B ci/verify.py
