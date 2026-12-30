@@ -14,10 +14,10 @@ where:
      (so the prime factors of `N - 1` are EXACTLY the first `n` primes
      `{2, 3, ..., p_n}`).
 
-Also records the exact computational status of `n = 12` (`MO/509306`,
-`formal-conjectures#12829`): no 37-smooth `k <= 10^14` (`N <= 7.42 * 10^26`,
-`12,408,241` candidates checked via `Mont128` C++17 sweep) yields a
-Euclid-Carmichael number, independently confirming OEIS A393389's `10^27` search.
+The theorems end at n = 11. The separate C++ search for n = 12 ranges
+over 37-smooth 1 ≤ k ≤ 10^14, with N = 7420738134810 * k + 1 < 10^27.
+See README.md for the computational evidence. Neither that sweep nor the
+general implication from Korselt's criterion is formalized here.
 -/
 
 namespace EuclidCarmichael

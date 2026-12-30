@@ -1,0 +1,218 @@
+{
+  "proofs": {
+    "EuclidCarmichael.lean": {
+      "EuclidCarmichael.all_ec_n2_to_n11": ["propext", "Classical.choice", "Quot.sound"],
+      "EuclidCarmichael.checkEC.eq_1": [],
+      "EuclidCarmichael.ec_n10": ["propext", "Classical.choice", "Quot.sound"],
+      "EuclidCarmichael.ec_n11": ["propext", "Classical.choice", "Quot.sound"],
+      "EuclidCarmichael.ec_n2": [],
+      "EuclidCarmichael.ec_n3": [],
+      "EuclidCarmichael.ec_n4": [],
+      "EuclidCarmichael.ec_n5": [],
+      "EuclidCarmichael.ec_n6": [],
+      "EuclidCarmichael.ec_n7": [],
+      "EuclidCarmichael.ec_n8": [],
+      "EuclidCarmichael.ec_n9": [],
+      "EuclidCarmichael.first_11_primes_ok": [],
+      "EuclidCarmichael.hasDivisorFrom.eq_1": [],
+      "EuclidCarmichael.hasDivisorFrom.eq_2": [],
+      "EuclidCarmichael.hasDivisorFrom.eq_def": [],
+      "EuclidCarmichael.hasDivisorFrom.match_1.congr_eq_1": [],
+      "EuclidCarmichael.hasDivisorFrom.match_1.congr_eq_2": [],
+      "EuclidCarmichael.hasDivisorFrom_add": ["propext", "Classical.choice", "Quot.sound"],
+      "EuclidCarmichael.hasDivisorFrom_add._proof_1_2": ["propext", "Classical.choice", "Quot.sound"],
+      "EuclidCarmichael.hasDivisorFrom_extend": ["propext", "Classical.choice", "Quot.sound"],
+      "EuclidCarmichael.hasDivisorFrom_extend._proof_1_2": ["propext", "Classical.choice", "Quot.sound"],
+      "EuclidCarmichael.hasDivisorFrom_sound": ["propext", "Classical.choice", "Quot.sound"],
+      "EuclidCarmichael.hasDivisorFrom_sound._proof_1_1": ["propext", "Classical.choice", "Quot.sound"],
+      "EuclidCarmichael.hasDivisorFrom_sound._proof_1_3": ["propext", "Classical.choice", "Quot.sound"],
+      "EuclidCarmichael.hasDivisorFrom_sound._proof_1_4": ["propext", "Classical.choice", "Quot.sound"],
+      "EuclidCarmichael.hasDivisorFrom_sound._proof_1_5": ["propext", "Classical.choice", "Quot.sound"],
+      "EuclidCarmichael.hasDivisorFrom_sound._proof_1_6": ["propext", "Classical.choice", "Quot.sound"],
+      "EuclidCarmichael.hasDivisorFrom_sound._proof_1_7": ["propext", "Classical.choice", "Quot.sound"],
+      "EuclidCarmichael.isPrimeBool.eq_1": [],
+      "EuclidCarmichael.isPrimeBool_of_fuel": ["propext", "Classical.choice", "Quot.sound"],
+      "EuclidCarmichael.isPrimeBool_of_fuel._proof_1_2": ["propext", "Classical.choice", "Quot.sound"],
+      "EuclidCarmichael.isPrimeBool_of_fuel._proof_1_3": ["propext", "Classical.choice", "Quot.sound"],
+      "EuclidCarmichael.isPrimeBool_sound": ["propext", "Classical.choice", "Quot.sound"],
+      "EuclidCarmichael.isPrimeBool_sound._proof_1_10": ["propext", "Classical.choice", "Quot.sound"],
+      "EuclidCarmichael.isPrimeBool_sound._proof_1_11": ["propext", "Classical.choice", "Quot.sound"],
+      "EuclidCarmichael.isPrimeBool_sound._proof_1_12": ["propext", "Classical.choice", "Quot.sound"],
+      "EuclidCarmichael.isPrimeBool_sound._proof_1_13": ["propext", "Classical.choice", "Quot.sound"],
+      "EuclidCarmichael.isPrimeBool_sound._proof_1_14": ["propext", "Classical.choice", "Quot.sound"],
+      "EuclidCarmichael.isPrimeBool_sound._proof_1_15": ["propext", "Classical.choice", "Quot.sound"],
+      "EuclidCarmichael.isPrimeBool_sound._proof_1_2": ["propext", "Classical.choice", "Quot.sound"],
+      "EuclidCarmichael.isPrimeBool_sound._proof_1_3": ["propext", "Classical.choice", "Quot.sound"],
+      "EuclidCarmichael.isPrimeBool_sound._proof_1_4": ["propext", "Classical.choice", "Quot.sound"],
+      "EuclidCarmichael.isPrimeBool_sound._proof_1_5": ["propext", "Classical.choice", "Quot.sound"],
+      "EuclidCarmichael.isPrimeBool_sound._proof_1_6": ["propext", "Classical.choice", "Quot.sound"],
+      "EuclidCarmichael.isPrimeBool_sound._proof_1_7": ["propext", "Classical.choice", "Quot.sound"],
+      "EuclidCarmichael.isPrimeBool_sound._proof_1_8": ["propext", "Classical.choice", "Quot.sound"],
+      "EuclidCarmichael.isPrimeBool_sound._proof_1_9": ["propext", "Classical.choice", "Quot.sound"],
+      "EuclidCarmichael.isStrictlyInc.eq_1": [],
+      "EuclidCarmichael.isStrictlyInc.eq_2": [],
+      "EuclidCarmichael.isStrictlyInc.eq_3": [],
+      "EuclidCarmichael.isStrictlyInc.eq_def": [],
+      "EuclidCarmichael.isStrictlyInc.match_1.congr_eq_1": [],
+      "EuclidCarmichael.isStrictlyInc.match_1.congr_eq_2": [],
+      "EuclidCarmichael.isStrictlyInc.match_1.congr_eq_3": [],
+      "_private.EuclidCarmichael.0.EuclidCarmichael.hasDivisorFrom.match_1.eq_1": [],
+      "_private.EuclidCarmichael.0.EuclidCarmichael.hasDivisorFrom.match_1.eq_2": [],
+      "_private.EuclidCarmichael.0.EuclidCarmichael.isStrictlyInc.match_1.eq_1": [],
+      "_private.EuclidCarmichael.0.EuclidCarmichael.isStrictlyInc.match_1.eq_2": [],
+      "_private.EuclidCarmichael.0.EuclidCarmichael.isStrictlyInc.match_1.eq_3": []
+    },
+    "ci/StatementLocks.lean": {
+      "StatementLocks.certificate": [],
+      "StatementLocks.division": [],
+      "StatementLocks.increasing": [],
+      "StatementLocks.primality": [],
+      "StatementLocks.products": [],
+      "StatementLocks.witnesses": ["propext", "Classical.choice", "Quot.sound"]
+    }
+  },
+  "smoke": [
+    {
+      "source": "search_ec12_fast.cpp",
+      "args": [
+        "2",
+        "288"
+      ],
+      "stdout": "search n=2 primorial=6 k_limit=288 N_limit=1729 self_test=ok\nhit n=2 k=288 N=1729 factors=7*13*19\nstatus=complete tested=29 max_k=288 sum_k=2350 fermat_rejected=12 certified_prime=11 checked=6 found=1 unresolved=0\n",
+      "stderr": ""
+    },
+    {
+      "source": "search_ec12_fast.cpp",
+      "args": [
+        "3",
+        "656100"
+      ],
+      "stdout": "search n=3 primorial=30 k_limit=656100 N_limit=19683001 self_test=ok\nhit n=3 k=656100 N=19683001 factors=13*37*151*271\nstatus=complete tested=467 max_k=656100 sum_k=54286865 fermat_rejected=328 certified_prime=100 checked=39 found=1 unresolved=0\n",
+      "stderr": ""
+    },
+    {
+      "source": "search_ec12_fast.cpp",
+      "args": [
+        "4",
+        "2057529600"
+      ],
+      "stdout": "search n=4 primorial=210 k_limit=2057529600 N_limit=432081216001 self_test=ok\nhit n=4 k=2057529600 N=432081216001 factors=271*433*487*7561\nstatus=complete tested=5871 max_k=2057529600 sum_k=1780283783105 fermat_rejected=4706 certified_prime=982 checked=183 found=1 unresolved=0\n",
+      "stderr": ""
+    },
+    {
+      "source": "search_ec12_fast.cpp",
+      "args": [
+        "5",
+        "2178"
+      ],
+      "stdout": "search n=5 primorial=2310 k_limit=2178 N_limit=5031181 self_test=ok\nhit n=5 k=2178 N=5031181 factors=19*23*29*397\nstatus=complete tested=275 max_k=2178 sum_k=194159 fermat_rejected=173 certified_prime=98 checked=4 found=1 unresolved=0\n",
+      "stderr": ""
+    },
+    {
+      "source": "search_ec12_fast.cpp",
+      "args": [
+        "6",
+        "240"
+      ],
+      "stdout": "search n=6 primorial=30030 k_limit=240 N_limit=7207201 self_test=ok\nhit n=6 k=240 N=7207201 factors=17*353*1201\nstatus=complete tested=107 max_k=240 sum_k=10106 fermat_rejected=65 certified_prime=40 checked=2 found=1 unresolved=0\n",
+      "stderr": ""
+    },
+    {
+      "source": "search_ec12_fast.cpp",
+      "args": [
+        "7",
+        "18480"
+      ],
+      "stdout": "search n=7 primorial=510510 k_limit=18480 N_limit=9434224801 self_test=ok\nhit n=7 k=18480 N=9434224801 factors=23*241*1021*1667\nstatus=complete tested=1252 max_k=18480 sum_k=7440880 fermat_rejected=928 certified_prime=320 checked=4 found=1 unresolved=0\n",
+      "stderr": ""
+    },
+    {
+      "source": "search_ec12_fast.cpp",
+      "args": [
+        "8",
+        "42350"
+      ],
+      "stdout": "search n=8 primorial=9699690 k_limit=42350 N_limit=410781871501 self_test=ok\nhit n=8 k=42350 N=410781871501 factors=61*571*1021*11551\nstatus=complete tested=2330 max_k=42350 sum_k=31922239 fermat_rejected=1804 certified_prime=523 checked=3 found=1 unresolved=0\n",
+      "stderr": ""
+    },
+    {
+      "source": "search_ec12_fast.cpp",
+      "args": [
+        "9",
+        "193600"
+      ],
+      "stdout": "search n=9 primorial=223092870 k_limit=193600 N_limit=43190779632001 self_test=ok\nhit n=9 k=193600 N=43190779632001 factors=31*41*79*251*599*2861\nstatus=complete tested=5794 max_k=193600 sum_k=354116985 fermat_rejected=4623 certified_prime=1169 checked=2 found=1 unresolved=0\n",
+      "stderr": ""
+    },
+    {
+      "source": "search_ec12_fast.cpp",
+      "args": [
+        "10",
+        "9344123712"
+      ],
+      "stdout": "search n=10 primorial=6469693230 k_limit=9344123712 N_limit=60453613919808869761 self_test=ok\nhit n=10 k=9344123712 N=60453613919808869761 factors=47*61*79*331*2731*7177*41141\nstatus=complete tested=391211 max_k=9344123712 sum_k=867663786323279 fermat_rejected=333544 certified_prime=57651 checked=16 found=1 unresolved=0\n",
+      "stderr": ""
+    },
+    {
+      "source": "search_ec12_fast.cpp",
+      "args": [
+        "11",
+        "30000"
+      ],
+      "stdout": "search n=11 primorial=200560490130 k_limit=30000 N_limit=6016814703900001 self_test=ok\nhit n=11 k=26624 N=5339722489221121 factors=191*349*859*5153*18097\nstatus=complete tested=3259 max_k=30000 sum_k=34906161 fermat_rejected=2649 certified_prime=609 checked=1 found=1 unresolved=0\n",
+      "stderr": ""
+    },
+    {
+      "source": "search_ec12_fast.cpp",
+      "args": [
+        "11",
+        "30000",
+        "--divisor-budget=0"
+      ],
+      "stdout": "search n=11 primorial=200560490130 k_limit=30000 N_limit=6016814703900001 self_test=ok\nstatus=incomplete tested=3259 max_k=30000 sum_k=34906161 fermat_rejected=2649 certified_prime=609 checked=0 found=0 unresolved=1\n",
+      "stderr": "unresolved n=11 k=26624 N=5339722489221121 divisor_budget=0\n"
+    },
+    {
+      "source": "search_ec12_fast.cpp",
+      "args": [
+        "2",
+        "18446744073709551615"
+      ],
+      "stdout": "search n=2 primorial=6 k_limit=18446744073709551615 N_limit=110680464442257309691 self_test=ok\nhit n=2 k=288 N=1729 factors=7*13*19\nhit n=2 k=7776 N=46657 factors=13*37*97\nstatus=complete tested=1344 max_k=17991041643939889152 sum_k=1057612354727840021817 fermat_rejected=1190 certified_prime=39 checked=115 found=2 unresolved=0\n",
+      "stderr": ""
+    },
+    {
+      "source": "search_ec12_fast.cpp",
+      "args": [
+        "12",
+        "1"
+      ],
+      "stdout": "search n=12 primorial=7420738134810 k_limit=1 N_limit=7420738134811 self_test=ok\nstatus=complete tested=1 max_k=1 sum_k=1 fermat_rejected=1 certified_prime=0 checked=0 found=0 unresolved=0\n",
+      "stderr": ""
+    },
+    {
+      "source": "search_ec12_fast.cpp",
+      "args": [
+        "12",
+        "41"
+      ],
+      "stdout": "search n=12 primorial=7420738134810 k_limit=41 N_limit=304250263527211 self_test=ok\nstatus=complete tested=40 max_k=40 sum_k=820 fermat_rejected=32 certified_prime=8 checked=0 found=0 unresolved=0\n",
+      "stderr": ""
+    },
+    {
+      "source": "search_ec12_fast.cpp",
+      "args": [
+        "12",
+        "100000000"
+      ],
+      "stdout": "search n=12 primorial=7420738134810 k_limit=100000000 N_limit=742073813481000000001 self_test=ok\nstatus=complete tested=152482 max_k=100000000 sum_k=4353619221268 fermat_rejected=130262 certified_prime=22220 checked=0 found=0 unresolved=0\n",
+      "stderr": ""
+    },
+    {
+      "source": "search_ec12_fast.cpp",
+      "args": [],
+      "stdout": "search n=12 primorial=7420738134810 k_limit=100000000000000 N_limit=742073813481000000000000001 self_test=ok\nstatus=complete tested=12408241 max_k=100000000000000 sum_k=263249305212201016745 fermat_rejected=10984227 certified_prime=1423958 checked=56 found=0 unresolved=0\n",
+      "stderr": ""
+    }
+  ]
+}
