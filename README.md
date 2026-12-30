@@ -1,3 +1,5 @@
+> Support independent math & formalization work (one-time or monthly): https://github.com/sponsors/staccDOTsol
+
 # euclid-carmichael-lean
 
 **Lean certifies ten witnesses, one for each `n = 2..11`.** A separate C++17
